@@ -7,8 +7,8 @@ html, body{
 
 #camera, #camera--view, #camera--sensor, #camera--output{
     position: fixed;
-    height: 111360px;
-    width: 148480px;
+    height: 445440px;
+    width: 593920px;
     object-fit: cover;
 }
 
